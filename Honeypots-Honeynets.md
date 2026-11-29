@@ -4,13 +4,11 @@
 - Machines that exist on the network, but do not contain sensitive or valuable data, and are meant to distract and occupy malicious or unauthorized intruders.
 
 ---
-
 ### นิยามตาม [NIST Glossary (Honeypot)](https://csrc.nist.gov/glossary/term/honeypot)
 
 - A system (e.g., a web server) or system resource (e.g., a file on a server) that is designed to be attractive to potential crackers and intruders.
 
 ---
-
 ### นิยามตาม [OECD Glossary (Honeynet)](https://www.oecd.org/)
 
 - Two or more honeypots on a network form a honeynet.
@@ -30,19 +28,18 @@
 - Honeynet หมายถึงเครือข่ายที่ประกอบด้วย Honeypot จำนวนตั้งแต่สองระบบขึ้นไป ซึ่งเชื่อมต่อกันอยู่บนเครือข่าย
 
 ---
-
 ### ตัวอย่าง
 
-**Honeypot**
+#### Honeypot
 
 - Cowrie: honeypot สำหรับ SSH/Telnet ที่บันทึกการเดารหัสผ่าน และคำสั่งที่ผู้โจมตีพิมพ์เข้ามา
 - Dionaea: honeypot ที่ใช้ดักจับมัลแวร์ที่แพร่ผ่านช่องโหว่ของบริการเครือข่าย
   
-**Honeynet**
+#### Honeynet
 
 - T-Pot: แพลตฟอร์มที่รวบรวม Honeypot หลายประเภทไว้ในระบบเดียวกัน เพื่อดึงดูดผู้บุกรุกและเก็บข้อมูลพฤติกรรมการโจมตี พร้อมเครื่องมือสำหรับวิเคราะห์และแสดงผลข้อมูล ซึ่งสามารถนำไปใช้สร้างระบบ Honeynet ได้
 - The Honeynet Project: องค์กรวิจัยด้านความปลอดภัยที่ไม่แสวงหากำไร ใช้ honeynet จับพฤติกรรมของผู้โจมตีจริง แล้วเผยแพร่ผลวิเคราะห์ให้คนในวงการนำไปป้องกันระบบ
 
-**ตัวอย่างสถานการณ์**
+#### ตัวอย่างสถานการณ์
 
 - ตัวอย่างสถานการณ์: บริษัทตั้งเซิร์ฟเวอร์ปลอมที่ดูเหมือนฐานข้อมูลลูกค้าในเครือข่ายภายใน ไม่มีพนักงานต้องใช้งาน ดังนั้นถ้ามีการเชื่อมต่อเข้ามา ทีม security จะรู้ทันทีว่ามีผู้บุกรุกหรือมัลแวร์กำลังสแกนเครือข่าย
