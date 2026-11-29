@@ -1,19 +1,17 @@
 # Honeypots / Honeynets
-### นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#h)
+## นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#h)
 
 - Machines that exist on the network, but do not contain sensitive or valuable data, and are meant to distract and occupy malicious or unauthorized intruders.
 
----
-### นิยามตาม [NIST Glossary (Honeypot)](https://csrc.nist.gov/glossary/term/honeypot)
+## นิยามตาม [NIST Glossary (Honeypot)](https://csrc.nist.gov/glossary/term/honeypot)
 
 - A system (e.g., a web server) or system resource (e.g., a file on a server) that is designed to be attractive to potential crackers and intruders.
 
----
-### นิยามตาม [OECD Glossary (Honeynet)](https://www.oecd.org/)
+## นิยามตาม [OECD Glossary (Honeynet)](https://www.oecd.org/)
 
 - Two or more honeypots on a network form a honeynet.
 
-### แปลไทย
+## แปลไทย
 
 #### Claude
 
@@ -27,8 +25,7 @@
 - ทรัพยากรไอทีหรือระบบจำลอง (เช่น เว็บเซิร์ฟเวอร์ หรือไฟล์ข้อมูล) ที่ถูกสร้างขึ้นมาเพื่อล่อตาล่อใจผู้เจาะระบบให้เข้ามาติดกับ ไม่ต่างอะไรกับการใช้น้ำผึ้งเป็นตัวล่อหมี
 - Honeynet หมายถึงเครือข่ายที่ประกอบด้วย Honeypot จำนวนตั้งแต่สองระบบขึ้นไป ซึ่งเชื่อมต่อกันอยู่บนเครือข่าย
 
----
-### ตัวอย่าง
+## ตัวอย่าง
 
 #### Honeypot
 
