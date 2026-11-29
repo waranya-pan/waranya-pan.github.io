@@ -1,5 +1,4 @@
 # Honeypots / Honeynets
-
 ## นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#h)
 
 - Machines that exist on the network, but do not contain sensitive or valuable data, and are meant to distract and occupy malicious or unauthorized intruders.
