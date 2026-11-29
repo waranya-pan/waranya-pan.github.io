@@ -2,16 +2,19 @@
 ### นิยามตาม [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#h)
 
 - Machines that exist on the network, but do not contain sensitive or valuable data, and are meant to distract and occupy maliciousor unauthorized intruders, as a means ofdelaying their attempts to accessproduction data/assets. A number ofmachines of this kind, linked together as anetwork or subnet, are referred to as a “honeynet.”
+  
 ---
 
 ### นิยามตาม [NIST Glossary (Honeypot)](https://csrc.nist.gov/glossary/term/honeypot)
 
 -  A system (e.g., a web server) or system resource (e.g., a file on a server) that is designed to be attractive to potential crackers and intruders, like honey is attractive to bears.
+  
 ---
 
 ### นิยามตาม [OECD Glossary (Honeynet)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2009/02/computer-viruses-and-other-malicious-software_g1gh9f10/9789264056510-en.pdf)
 
 - Two or more honeypots on a network form a honeynet.
+  
 ---
 
 ### แปลไทย
