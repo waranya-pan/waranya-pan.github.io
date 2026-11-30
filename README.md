@@ -1,8 +1,15 @@
-# waranya-pan.github.io
-## 1.Profile
+# Waranya Panphadung
 
-[งาน github page Profile](https://waranya-pan.github.io/Profile)
+## Selected Topic
 
-## 2.Keyword 
+### 1. GitHub Page
 
-[งาน Int'l Computer Security Day](https://waranya-pan.github.io/Honeypots-Honeynets)
+#### แนะนำตัวสั้น ๆ พร้อมรูปโปรไฟล์ ใช้ bullet และแทรกรูปจากโฟลเดอร์ด้วย Markdown
+
+- ลิงก์ส่งงาน: [My Profile](https://waranya-pan.github.io/Profile)
+
+### 2. Int'l Computer Security Day
+
+#### Keyword ที่ได้รับคือ Honeypots / Honeynets: นิยามจาก CISSP, NIST และ OECD คำแปลจาก GenAI 2 ตัว และตัวอย่างการใช้งานจริง
+
+- ลิงก์ส่งงาน: [Honeypots / Honeynets](https://waranya-pan.github.io/Honeypots-Honeynets)
