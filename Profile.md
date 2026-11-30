@@ -1,4 +1,4 @@
 Name and Nickname
 * Waranya Panphadung
 * Nuea
-![รูปของฉัน](./profile.jng)
+![รูปของฉัน](./profile.png)
