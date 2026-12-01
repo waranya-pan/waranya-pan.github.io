@@ -1,5 +1,8 @@
-### Name and Nickname
-* Waranya Panphadung
-* Nuea
+## Profile
+
+* Name: Waranya Panphadung
+* Nickname: Nuea
+
+## Photo
 
 ![รูปของฉัน](./profile.png)
