@@ -3,7 +3,7 @@
 
 - Machines that exist on the network, but do not contain sensitive or valuable data, and are meant to distract and occupy malicious or unauthorized intruders.
 
-## นิยามตาม [NIST Glossary (Honeypot)](https://csrc.nist.gov/glossary/term/honeypot)
+## นิยามตาม [NIST Glossary](https://csrc.nist.gov/glossary/term/honeypot)
 
 - A system (e.g., a web server) or system resource (e.g., a file on a server) that is designed to be attractive to potential crackers and intruders.
 
