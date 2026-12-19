@@ -24,4 +24,4 @@
 
 #### สร้างไฟล์มาก่อน แสดง content ของไฟล์ check ค่า hash แก้ไขไฟล์ แสดง content หลังแก้ check ค่า hash ของไฟล์หลังแก้
 
-- ลิงก์ส่งงาน: [Integrity Checking in Linux](https://waranya-pan.github.io/Intergrity-Checking)
+- ลิงก์ส่งงาน: [Integrity Checking in Linux](https://waranya-pan.github.io/Integrity-Checking)
