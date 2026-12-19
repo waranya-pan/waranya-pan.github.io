@@ -13,3 +13,9 @@
 #### Keyword ที่ได้รับคือ Honeypots / Honeynets: นิยามจาก CISSP, NIST และ OECD คำแปลจาก GenAI 2 ตัว และตัวอย่างการใช้งานจริง
 
 - ลิงก์ส่งงาน: [Honeypots / Honeynets](https://waranya-pan.github.io/Honeypots-Honeynets)
+
+### 3. [ X'Mas & NY 2027 Card ] - Steganography
+
+#### card Merry X'mas and Happy NY 2027
+
+- ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](https://waranya-pan.github.io/Steg)
