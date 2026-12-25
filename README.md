@@ -28,9 +28,9 @@
 
 ### งานกลุ่ม
 
-#### 2. Security Controls
+### 2. Security Controls
 - ลิงก์ส่งงาน: [Encryption](https://waranya-pan.github.io/Encryption),[Smoke_Detectors](https://waranya-pan.github.io/Smoke_Detectors)
 
-#### 3. Let's Collab
+### 3. Let's Collab
 
 - ลิงก์ส่งงาน: [Let's Collab](https://waranya-pan.github.io/Lets-collab)
