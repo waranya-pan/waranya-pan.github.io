@@ -30,4 +30,4 @@
 
 #### 3. Let's Collab
 
-- ลิงก์ส่งงาน: [Let's Collab](https://waranya-pan.github.io/Lets-colab)
+- ลิงก์ส่งงาน: [Let's Collab](https://waranya-pan.github.io/Lets-collab)
