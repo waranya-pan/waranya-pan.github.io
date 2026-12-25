@@ -29,7 +29,7 @@
 ### งานกลุ่ม
 
 #### 2. Security Controls
-- ลิงก์ส่งงาน: [Encryp](https://waranya-pan.github.io/Lets-collab)
+- ลิงก์ส่งงาน: [Encryption](https://waranya-pan.github.io/Encryption),[Smoke_Detectors](https://waranya-pan.github.io/Smoke_Detectors)
 
 #### 3. Let's Collab
 
