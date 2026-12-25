@@ -28,6 +28,9 @@
 
 ### งานกลุ่ม
 
+#### 2. Security Controls
+- ลิงก์ส่งงาน: [Encryp](https://waranya-pan.github.io/Lets-collab)
+
 #### 3. Let's Collab
 
 - ลิงก์ส่งงาน: [Let's Collab](https://waranya-pan.github.io/Lets-collab)
